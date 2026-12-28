@@ -1,4 +1,4 @@
-### Hello world! Welcome to my GitHub profile! ![wave](https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif)
+### Hello world! Welcome! ![wave](https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif)
 
 [![LinkedIn](https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/linkedin-3-16.png)](https://www.linkedin.com/in/keithstack/)
 
