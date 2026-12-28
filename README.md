@@ -12,7 +12,9 @@
 
 ### GitHub Contributions
 
-![MrStacks - 3D GitHub Contribution Graph](https://github-profiles-insights.vercel.app/api/contrib-3d?username=MrStacks&style=green&animate=true)
+![MrStacks - Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MrStacks&theme=github-compact)
+
+![MrStacks - Contribution Streak](https://streak-stats.demolab.com/?user=MrStacks)
 
 ---
 
